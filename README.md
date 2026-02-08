@@ -1,5 +1,8 @@
 # WebApp QA Assistant
 
+> [!WARNING]
+> **Proof of Concept:** This project is a live-coded prototype in a very early stage. It is not suitable for production use and is intended for demonstration and development purposes only.
+
 A browser extension and CLI tool to help QA and developer teams capture issues, analyze them with AI, and file them to GitHub.
 
 ## Architecture
